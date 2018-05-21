@@ -11,13 +11,6 @@ Note that the build fails against MS Visual Studio Community Edition 2017.
 Gradle is optional. If gradle is not installed use the provided `gradlew` wrapper to run the build. 
 
 # How to build
-Run `gradle build` (or `gradlew build` to use the wrapper if Gradle is not installed). The build will fail on the first run with error: 
+Run `gradle assemble` (or `gradlew assemble` to use the wrapper if Gradle is not installed). 
 
-`KinectRecognizer.cpp(24): fatal error C1083: Cannot open include file: 'org_jvoicexml_implementation_kinect_KinectRecognizer.h'`
-
-To resolve this, copy the `org_jvoicexml_implementation_kinect_KinectRecognizer.h` file from org.jvoicexml.implementation.kinect\build\include to org.jvoicexml.implementation.kinect\src\main\cpp. Then run the build command again.
-
-On this second attempt, all components should build but the build will fail due to failing tests.
-
-* TODO: Fix missing header file in build
-* TODO: Fix failing tests
+Note that `gradle build` does not currently work due to failing tests in some submodules.
